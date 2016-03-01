@@ -21,10 +21,10 @@ This put the output in a file called "PandoraTrace.txt" instead of the text scro
 You can show what an instruction writes to a register.
 
 ### SHOW_STACK
-You can see the changes to the address in the stack pointer and the line of code where it happened
+You can see the changes to the address in the stack pointer and the line of code where it happened.
 
 ### TRACE_WRITE
-You can see all the writes to the 32016 Virtual RAM
+You can see all the writes to the 32016 Virtual RAM.
 
 
 
